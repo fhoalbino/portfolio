@@ -13,7 +13,7 @@ Site estático em HTML e CSS para currículo/portfólio profissional.
 ## Dados principais
 
 - Nome: Fabio Higor
-- Cargo: Software Engineer Full-Stack | React Native + Node.js | Engenharia com IA
+- Cargo: Engenheiro de Software Full-Stack | React, Node.js, APIs REST e e-commerce
 - Localização: São Paulo, Brasil
 - E-mail: fabiohigdev@gmail.com
 - GitHub: <https://github.com/fhoalbino>
