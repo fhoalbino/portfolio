@@ -377,6 +377,14 @@ p {
   line-height: 1.45;
 }
 
+.proof-item:last-child {
+  gap: 10px;
+}
+
+.proof-item:last-child strong {
+  font-size: clamp(1.35rem, 2.15vw, 1.95rem);
+}
+
 .section {
   margin-top: 94px;
 }
