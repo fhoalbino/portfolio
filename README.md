@@ -1,41 +1,29 @@
-# Fabio Higor | Currículo Online
+# Fabio Higor | Portfólio
 
-Site estático em HTML e CSS para currículo/portfólio profissional.
+Landing page estática para apresentar a experiência profissional, projetos em produção e projetos pessoais em desenvolvimento.
 
 ## Conteúdo
 
-- Resumo profissional
-- Habilidades técnicas em grid
-- Experiência profissional
-- Projetos pessoais
-- Formação e idiomas
-
-## Dados principais
-
-- Nome: Fabio Higor
-- Cargo: Engenheiro de Software Full-Stack | React, Node.js, APIs REST e e-commerce
-- Localização: São Paulo, Brasil
-- E-mail: fabiohigdev@gmail.com
-- GitHub: <https://github.com/fhoalbino>
-- LinkedIn: <https://www.linkedin.com/in/fhoalbino/>
+- Apresentação e contato
+- Projetos em destaque e resultados
+- Trajetória profissional
+- Tecnologias
+- Currículos em PDF para download em português e inglês
 
 ## Publicação
 
-Repositório:
-
-<https://github.com/fhoalbino/portfolio>
-
-GitHub Pages:
-
-<https://fhoalbino.github.io/portfolio/>
+- Repositório: <https://github.com/fhoalbino/portfolio>
+- GitHub Pages: <https://fhoalbino.github.io/portfolio/>
 
 ## Arquivos
 
-- `index.html`: estrutura e conteúdo do currículo.
-- `style.css`: layout dark, responsividade e estilos de impressão/PDF.
-- `favicon.svg`: ícone "F" exibido na aba do navegador.
+- `index.html`: conteúdo e estrutura semântica.
+- `style.css`: identidade visual, layout responsivo e estilos de impressão.
+- `assets/fabio-higor.jpeg`: foto de perfil usada na apresentação.
+- `favicon.svg`: monograma FH em papel claro e ferrugem.
+- `output/pdf/Fabio_Higor_Curriculo_Full_Stack_PT_BR.pdf`: currículo em português.
+- `output/pdf/Fabio_Higor_Resume_Full_Stack_EN.pdf`: resume in English.
+- `scripts/generate_resumes.py`: fonte e geração dos currículos em português e inglês.
+  Requer Python 3.10+, ReportLab e Arial no Windows.
 
-## Observações
-
-- O CSS inclui regras de impressão para gerar PDF pelo navegador.
-- O layout é responsivo e não depende de frameworks ou bibliotecas externas.
+O site usa HTML e CSS sem framework ou dependências externas.
