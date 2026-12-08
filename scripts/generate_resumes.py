@@ -20,7 +20,7 @@ PT = {
     "summary_heading": "Resumo profissional",
     "filename": "Fabio_Higor_Curriculo_Full_Stack_PT_BR.pdf",
     "title": "Currículo | Fabio Higor",
-    "headline": "Desenvolvedor Full Stack Pleno | Web, Mobile e Integrações",
+    "headline": "Desenvolvedor Full Stack Pleno | IA Generativa e LLMs",
     "location": "Guaratinguetá, SP | Remoto",
     "summary": (
         "Desenvolvedor Full Stack com experiência em produtos web, mobile e e-commerce. "
@@ -36,11 +36,10 @@ PT = {
         ("E-commerce e CMS", "Nuvemshop, WordPress, WooCommerce, Divi, Elementor, ACF, Meta Box e JetEngine"),
         ("Back-end e integrações", "APIs REST, MySQL, Sankhya, Integrai e Pagar.me"),
         ("Ferramentas", "Docker, Git, Bitbucket, Linux e SSH"),
-        ("IA e APIs", "Claude, Codex, Gemini, Ollama e APIs da OpenAI e Anthropic"),
+        ("IA aplicada", "Integração de LLMs por APIs, fine-tuning e expressões regulares (RegEx)"),
     ],
     "experience_heading": "Experiência profissional",
     "employer": "The One IT | Guaratinguetá, SP | Remoto",
-    "employment_dates": "Abr/2023 - Presente",
     "roles": [
         ("Desenvolvedor Full Stack", "Abr/2025 - Presente"),
         ("Estagiário em Desenvolvimento de Software", "Abr/2023 - Mar/2025"),
@@ -52,7 +51,7 @@ PT = {
     "projects_heading": "Projetos selecionados",
     "projects": [
         (
-            "GOSPA MIRA", "Atual",
+            "GOSPA MIRA", "Em andamento",
             "Validação individual de produtos, preços e movimentações de entrada e saída de estoque no fluxo entre Sankhya, Integrai e Nuvemshop. Também atuo em telas de conta, pedidos e endereços, e na navegação responsiva."
         ),
         (
@@ -95,7 +94,7 @@ EN = {
     "summary_heading": "Professional summary",
     "filename": "Fabio_Higor_Resume_Full_Stack_EN.pdf",
     "title": "Resume | Fabio Higor",
-    "headline": "Mid-Level Full Stack Developer | Web, Mobile & Integrations",
+    "headline": "Mid-Level Full Stack AI Engineer | Generative AI and LLMs",
     "location": "Guaratinguetá, SP, Brazil | Remote",
     "summary": (
         "Mid-level Full Stack Developer experienced in web, mobile and e-commerce products. "
@@ -110,11 +109,10 @@ EN = {
         ("E-commerce & CMS", "Nuvemshop, WordPress, WooCommerce, Divi, Elementor, ACF, Meta Box and JetEngine"),
         ("Backend & integrations", "REST APIs, MySQL, Sankhya, Integrai and Pagar.me"),
         ("Tools", "Docker, Git, Bitbucket, Linux and SSH"),
-        ("AI tools & APIs", "Claude, Codex, Gemini, Ollama, OpenAI APIs and Anthropic APIs"),
+        ("Applied AI", "LLM API integration, fine-tuning, and regular expressions (RegEx)"),
     ],
     "experience_heading": "Professional experience",
     "employer": "The One IT | Guaratinguetá, SP | Remote",
-    "employment_dates": "Apr 2023 - Present",
     "roles": [
         ("Full Stack Developer", "Apr 2025 - Present"),
         ("Software Development Intern", "Apr 2023 - Mar 2025"),
@@ -126,7 +124,7 @@ EN = {
     "projects_heading": "Selected projects",
     "projects": [
         (
-            "GOSPA MIRA", "Current",
+            "GOSPA MIRA", "Ongoing",
             "Validate products, prices, and inbound and outbound stock movements one item at a time across Sankhya, Integrai and Nuvemshop. Also work on account, order and address pages, and responsive navigation."
         ),
         (
@@ -350,7 +348,7 @@ def build_resume(data: dict, output_dir: Path) -> Path:
     story.append(skills)
 
     section(data["experience_heading"])
-    story.append(make_row(data["employer"], data["employment_dates"], content_width, styles))
+    story.append(para(data["employer"], styles["entry"]))
     roles = Table(
         [[para(role, styles["role"]), para(date, styles["date"])] for role, date in data["roles"]],
         colWidths=[content_width - 104, 104],
